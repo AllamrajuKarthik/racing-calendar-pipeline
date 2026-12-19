@@ -2011,3 +2011,20 @@
 2026-12-18 13:38:45,172 - INFO - Fetching SRO_GT
 2026-12-18 13:38:45,934 - INFO - SRO_GT: 0 upcoming races found
 2026-12-18 13:38:45,934 - INFO - === Pipeline run finished ===
+2026-12-19 12:56:15,694 - INFO - === Pipeline run started ===
+2026-12-19 12:56:15,699 - INFO - Fetching WEC
+2026-12-19 12:56:16,724 - INFO - WEC: 9 upcoming races found
+2026-12-19 12:56:16,724 - INFO - no change: FIA WEC | 6 Hours of Imola
+2026-12-19 12:56:16,724 - INFO - no change: FIA WEC | 6 Hours of Fuji
+2026-12-19 12:56:16,725 - INFO - no change: FIA WEC | 6 Hours of Silverstone
+2026-12-19 12:56:16,725 - INFO - no change: FIA WEC | 6 Hours of Spa-Francorchamps
+2026-12-19 12:56:16,725 - INFO - no change: FIA WEC | Lone Star Le Mans (COTA)
+2026-12-19 12:56:16,725 - INFO - no change: FIA WEC | 24 Hours of Le Mans
+2026-12-19 12:56:16,725 - INFO - no change: FIA WEC | 6 Hours of São Paulo
+2026-12-19 12:56:16,725 - INFO - no change: FIA WEC - 8 Hours of Bahrain
+2026-12-19 12:56:16,725 - INFO - no change: FIA WEC | Qatar 1812 km
+2026-12-19 12:56:16,725 - INFO - Fetching WRC
+2026-12-19 12:56:17,587 - INFO - WRC: 0 upcoming races found
+2026-12-19 12:56:17,587 - INFO - Fetching SRO_GT
+2026-12-19 12:56:18,326 - INFO - SRO_GT: 0 upcoming races found
+2026-12-19 12:56:18,326 - INFO - === Pipeline run finished ===
