@@ -2247,3 +2247,35 @@
 2026-12-31 15:03:28,242 - INFO - Fetching SRO_GT
 2026-12-31 15:03:29,044 - INFO - SRO_GT: 0 upcoming races found
 2026-12-31 15:03:29,044 - INFO - === Pipeline run finished ===
+2027-01-01 15:34:32,496 - INFO - === Pipeline run started ===
+2027-01-01 15:34:32,500 - INFO - Fetching WEC
+2027-01-01 15:34:33,499 - INFO - WEC: 9 upcoming races found
+2027-01-01 15:34:33,499 - INFO - no change: FIA WEC | Qatar 1812 km
+2027-01-01 15:34:33,499 - INFO - no change: FIA WEC | 6 Hours of Spa-Francorchamps
+2027-01-01 15:34:33,499 - INFO - no change: FIA WEC | 6 Hours of Imola
+2027-01-01 15:34:33,499 - INFO - no change: FIA WEC | 6 Hours of Silverstone
+2027-01-01 15:34:33,499 - INFO - no change: FIA WEC | 6 Hours of Fuji
+2027-01-01 15:34:33,499 - INFO - no change: FIA WEC | Lone Star Le Mans (COTA)
+2027-01-01 15:34:33,500 - INFO - no change: FIA WEC | 24 Hours of Le Mans
+2027-01-01 15:34:33,500 - INFO - no change: FIA WEC | 6 Hours of São Paulo
+2027-01-01 15:34:33,500 - INFO - no change: FIA WEC - 8 Hours of Bahrain
+2027-01-01 15:34:33,500 - INFO - Fetching WRC
+2027-01-01 15:34:34,454 - INFO - WRC: 15 upcoming races found
+2027-01-01 15:34:34,454 - INFO - no change: WRC | Rally Saudi Arabia
+2027-01-01 15:34:34,454 - INFO - no change: WRC | Safari Rally Kenya
+2027-01-01 15:34:34,454 - INFO - no change: WRC | Rallye Monte-Carlo
+2027-01-01 15:34:34,454 - INFO - no change: WRC | Rally del Paraguay
+2027-01-01 15:34:34,455 - INFO - no change: WRC | Delfi Rally Estonia
+2027-01-01 15:34:34,455 - INFO - no change: WRC | Rally d'Italia
+2027-01-01 15:34:34,455 - INFO - no change: WRC | Rally Sweden
+2027-01-01 15:34:34,455 - INFO - no change: WRC | Croatia Rally
+2027-01-01 15:34:34,455 - INFO - no change: WRC | Hankook Rally US
+2027-01-01 15:34:34,455 - INFO - no change: WRC | Rally Scotland
+2027-01-01 15:34:34,455 - INFO - no change: WRC | Rally Islas Canarias
+2027-01-01 15:34:34,455 - INFO - no change: WRC | Secto Rally Finland
+2027-01-01 15:34:34,455 - INFO - no change: WRC | Rally Chile BioBío
+2027-01-01 15:34:34,455 - INFO - no change: WRC | EKO Acropolis Rally Greece
+2027-01-01 15:34:34,455 - INFO - no change: WRC | FORUM8 Rally Japan
+2027-01-01 15:34:34,455 - INFO - Fetching SRO_GT
+2027-01-01 15:34:35,143 - INFO - SRO_GT: 0 upcoming races found
+2027-01-01 15:34:35,143 - INFO - === Pipeline run finished ===
